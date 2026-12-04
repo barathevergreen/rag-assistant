@@ -1,0 +1,95 @@
+[
+  {
+    "question": "What are the main ways to fight disease germs according to the book?",
+    "answer": "The book names three ways to fight disease germs: keep the body strong so germs cannot live in it, keep germs out of the body, and prevent germs from accumulating by killing as many as possible [SOURCE 1].",
+    "supporting_chunks": [
+      {
+        "chunk_id": "cd0998c5ab64681a_p0008_c002904_0019",
+        "quote": "[3]    There are three principal ways by which we  fight disease germs: first, by ss, keeping our bodies so well and strong that germs cannot live in them; second, by ;Howto fight   —     | keeping germs out of our bodies: third, by preventing germs from accumulating in }8F™ the world—that is, by killing as many of them as possible.\n\nhttps://www.gutenberg.org/files/53974/53974-h/53974-h.htm?utm_source=chatgpt.com                                                        8/123",
+        "page": 8
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0009_c000807_0021",
+        "quote": "Remember.  |. Most sickness comes from failure to observe Nature's laws. 2. We must keep up a constant  fight against germs  that cause sickness.  3. We fight germs by killing as many of them as we can, and by keeping our bodies so strong that ifa disease germ enters  it cannot grow.\n\n[4]\n\nhttps://www.gutenberg.org/files/53974/53974-h/53974-h.htm?utm_source=chatgpt.com                                                          9/123",
+        "page": 9
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0009_c000000_0020",
+        "quote": "If it  is possible to keep so well and strong that disease germs cannot live in our bodies, you  will naturally  infer that there are other causes of sickness besides disease germs. That  1s true, for there are a great many things beside germs that cause our bodies to get into such a condition that disease germs can enter and grow and make us  ill. We sometimes call this a \"run-down\" condition. Before we begin, then, to study the germs that cause disease, we must learn how to keep our bodies strong and ready to fight these germs.\n\nQuestions.  |. What evidence have we that sickness  is not natural? 2. Name some of the fights going on in the animal world. 3, What can you say of the amount of illness caused by germs? 4. Tell what you have learned about germs.  5. Name three ways of fighting germs.",
+        "page": 9
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0008_c002555_0018",
+        "quote": "germs are those that enrich the ground, and these should be protected; but all germs that cause disease should be destroyed as rapidly as possible. These germs are fighting all the time against our health. They are not armed with guns and cannon, neither do they build forts from which to fight; but they get inside our bodies and attack us there.",
+        "page": 8
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0051_c000000_0214",
+        "quote": "CHAPTER XVII\n\nENCOURAGEMENT OF DISEASE BY UNCLEANLY HABITS\n\nWe shall not try to learn here all the ways by which  it is possible to destroy the germs of disease as they come from sick people. But there are certain rules (we sometimes call them fundamental principles) that you must know,  if you hope to keep well and to prevent others from getting sick.",
+        "page": 51
+      }
+    ]
+  },
+  {
+    "question": "How does the book describe the importance of pure air and its effect on health?",
+    "answer": "Pure air is essential to health; the book says lack of air can choke or kill body cells [SOURCE 1]. It recommends plenty of fresh air and says the nose warms, moistens, and filters dust from inhaled air before it reaches the lungs [SOURCE 4].",
+    "supporting_chunks": [
+      {
+        "chunk_id": "cd0998c5ab64681a_p0033_c000000_0131",
+        "quote": "CHAPTER  xX]\n\nNECESSITY FOR PURE AIR AND HOW TO SECURE  IT\n\nWe have learned how the cells of the body are killed by starvation. Now let us learn how they are choked to death, or killed by lack of air.",
+        "page": 33
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0115_c000000_0518",
+        "quote": "INDEX\n\nAdenoids, 49, 50\n\nAir, amount necessary for health, 45; effects of impure, 45-48: fresh air, when needed, 45—48: how secured, 46, 47; how changed in body, 45; necessity of pure air, 45-48\n\nAir cells, 175\n\nAlcohol, effect of, on body, 67-70; on brain work, 70: on consumptives, 69; on descendants, 69; on liver, 68: on morals, 69; on nervous system, 69; on powers of resistance, 68; on stomach, 67: false ideas about effects of, 67; what business men think of, 70\n\nAlimentary canal, 169, 170\n\nAmoebic dysentery, how prevented, 122; how spread, 122; where prevalent, 122\n\nAnimals free from typhoid fever, 113\n\nAntitoxin, how it acts, LOS—110: how discovered, 109: sometimes considered a poison, 111; prevents diphtheria, 110; saves lives, 110\n\nAqueous humor, 177\n\nArterial blood, 172\n\nArteries, 171\n\nArticles used by the sick, dangers from, 75; how to treat, 76\n\nBathing, importance of, 60; frequency of, 60\n\nBaths, hot, 61: cold, 61\n\nBedtime for children, 51",
+        "page": 115
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0006_c000826_0011",
+        "quote": "XI.  NECESSITY FOR PURE AIR AND HOW TO SECURE IT                45\n\nXII.  Rest ESSENTIAL TO HEALTH                                  51\n\nXIII.  CARE OF THE EYE AND EAR                                 56\n\nXIV.  CARE OF THE SKIN                                          60\n\nXV. COMMON POISONS TO BE AVOIDED                             64\n\nPART II—THE ENEMIES OF HEALTH\n\nXVI.  DISEASE GERMS                                             i3\n\nX VIL  ENCOURAGEMENT OF DISEASE BY UNCLEANLY HABITS                    Fie\n\nXVII.  FLies As CARRIERS OF DISEASE                                79\n\nXIX. How DISEASE GERMS GET INTO WATER                         85\n\nXX.  TRANSMISSION OF DISEASE THROUGH THE AIR                    89\n\nXXI.  INSECTS AS CARRIERS OF DISEASE                              92\n\nXXII. How To KEEP GERMS OUT OF WOUNDS                         95\n\n[vil    XXII.  TRANSMISSION OF DIPHTHERIA                              100\nXXIV.  THE CURE OF DIPHTHERIA                                  108",
+        "page": 6
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0035_c000000_0145",
+        "quote": "be practically equal to an increase in wages, because there would be fewer doctors’ bills to pay, and less likelihood of losing work through illness. Always have plenty of pure, fresh air wherever you are—in school, in bed, at work, or at play.\n\nThe cells in the skin of the nose secrete a watery fluid, and this fluid serves to ,-------------------4 moisten  the  air  as   it  passes through  the  nose.  Dry  air  irritates  the mucous Node.le membrane which lines the nose, throat, and lungs, and  it is very important that the ee ha air be moistened before   it reaches the  throat. Air  is also warmed as   it passes +-------------------+ through the nose. Cold air is irritating to the throat and lungs. The small hairs in the nose catch the dust and dirt in the air and prevent  it from going into the lungs.\n\n[49]    The nose was made to breathe through, and all the air that goes into your lungs should pass through your nose,  in order that  1t may be moistened, warmed, and cleansed,",
+        "page": 35
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0006_c000000_0010",
+        "quote": "CONTENTS\n\nPART I—THE FIGHT FOR HEALTH\n\nCHAPTER                                                                 PAGE\n\nI.  CONSTANT DANGER OF ILLNESS                                  }\nI].  THe Necessity OF CARING FOR THE BODY                        4\n\nIl. How CLOTHING AFFECTS HEALTH                               9\n\nIV.  THe Uses or Foop                                          14\n\nV.  CARE OF FOOD—MEarTs                                     Is\n\nVI.  CARE oF FOoOD—MILK                                      22\n\nVIl.  DECOMPOSITION OF FOOD                                  30\n\nVIII.  HarRM DONE BY IMPROPER COOKING                           34\n\nIX. How NEATNESS, CHEERFULNESS, AND GOOD MANNERS PROMOTE\nHEALTH                                                 37\n\nX.  DANGERS FROM Poor TEETH                                  41\n\nXI.  NECESSITY FOR PURE AIR AND HOW TO SECURE IT                45\n\nXII.  Rest ESSENTIAL TO HEALTH                                  51",
+        "page": 6
+      }
+    ]
+  },
+  {
+    "question": "Based on the principles described in the book, explain why preventing germs from entering the body and maintaining a clean environment together are more effective than either measure alone in reducing disease.",
+    "answer": "The book presents keeping germs out of the body and preventing their accumulation in the environment as separate defenses [SOURCE 1]. Used together, they address both a person's exposure and the amount of disease germs around them; this complementary-effect explanation is an inference from the book's principles, not a direct comparison stated in the cited passage.",
+    "supporting_chunks": [
+      {
+        "chunk_id": "cd0998c5ab64681a_p0008_c002904_0019",
+        "quote": "[3]    There are three principal ways by which we  fight disease germs: first, by ss, keeping our bodies so well and strong that germs cannot live in them; second, by ;Howto fight   —     | keeping germs out of our bodies: third, by preventing germs from accumulating in }8F™ the world—that is, by killing as many of them as possible.\n\nhttps://www.gutenberg.org/files/53974/53974-h/53974-h.htm?utm_source=chatgpt.com                                                        8/123",
+        "page": 8
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0051_c000000_0214",
+        "quote": "CHAPTER XVII\n\nENCOURAGEMENT OF DISEASE BY UNCLEANLY HABITS\n\nWe shall not try to learn here all the ways by which  it is possible to destroy the germs of disease as they come from sick people. But there are certain rules (we sometimes call them fundamental principles) that you must know,  if you hope to keep well and to prevent others from getting sick.",
+        "page": 51
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0008_c002555_0018",
+        "quote": "germs are those that enrich the ground, and these should be protected; but all germs that cause disease should be destroyed as rapidly as possible. These germs are fighting all the time against our health. They are not armed with guns and cannon, neither do they build forts from which to fight; but they get inside our bodies and attack us there.",
+        "page": 8
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0060_c000012_0253",
+        "quote": "TRANSMISSION OF DISEASE THROUGH THE AIR\n\nWe take germs into our bodies with the  air that we breathe. Since we cannot. stop breathing and live, we must see to  it that the air we breathe is kept pure.         {Disease germs in      ; There are always more germs in the                                            ini  mares! air of places  in  which  people  live  nea om closely crowded together than where    Fee     ge     eS there are only a few people. This  is    /_aaheaaamite proved by  Figure  47, which shows      igieoessraeareae that many more germs were found on  ‘aati a   culture   plate  exposed    in   the    SQ oe downtown part of New York City than      ‘                b on another plate exposed far uptown, where there are not so many people.      Fic. 47. (a) Prevalence ofgerms in air of Remember,  however,  that  all  germs      thickly populated districts. (b) Prevalence of are not disease germs.                     germs In air of sparsely populated districts.",
+        "page": 60
+      },
+      {
+        "chunk_id": "cd0998c5ab64681a_p0009_c000000_0020",
+        "quote": "If it  is possible to keep so well and strong that disease germs cannot live in our bodies, you  will naturally  infer that there are other causes of sickness besides disease germs. That  1s true, for there are a great many things beside germs that cause our bodies to get into such a condition that disease germs can enter and grow and make us  ill. We sometimes call this a \"run-down\" condition. Before we begin, then, to study the germs that cause disease, we must learn how to keep our bodies strong and ready to fight these germs.\n\nQuestions.  |. What evidence have we that sickness  is not natural? 2. Name some of the fights going on in the animal world. 3, What can you say of the amount of illness caused by germs? 4. Tell what you have learned about germs.  5. Name three ways of fighting germs.",
+        "page": 9
+      }
+    ]
+  }
+]

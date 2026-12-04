@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.serena/
+.claude/
+.chainlit/
+
+# Data (large files - not tracked in git)
+data/raw/*.json
+data/processed/
+data/chat_history/
+vectorstore/
+RAG_PROJECT.md
+REPORT.md
+ClAUDE.md
+
+# Results (regenerable, except the assignment submission output)
+results/*
+!results/assignment_answers.json
+
+# Environment
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chainlit
+.chainlit/translations/
+.files/

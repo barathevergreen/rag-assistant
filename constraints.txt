@@ -1,0 +1,8 @@
+torch==2.2.2
+numpy==1.26.4
+transformers==4.44.2
+sentence-transformers==3.4.1
+# Keep a macOS Intel wheel available for ChromaDB's transitive bcrypt dependency.
+bcrypt<5
+# Keep the tested PyArrow wheel compatible with the project's pinned NumPy 1.x.
+pyarrow==21.0.0
