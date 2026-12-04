@@ -93,4 +93,4 @@
   the deployed app uses OpenAI `gpt-4o-mini` (`LLM_PROVIDER=openai`).
 - Chainlit refused to start without `CHAINLIT_AUTH_SECRET`; a random secret was
   generated and set as a service variable.
-- Deployed URL: https://rag-exploration-production.up.railway.app
+- Deployed URL: https://rag-assistant-production-1a8ae57d.up.railway.app
