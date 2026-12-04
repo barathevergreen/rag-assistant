@@ -5,7 +5,7 @@ questions about the scanned e-book *Principles of Public Health*. It OCRs the
 PDF, indexes it, retrieves and reranks evidence, and returns answers grounded in
 cited chunks with PDF page numbers, through a Chainlit chat app and a CLI.
 
-**Live app:** https://rag-exploration-production.up.railway.app
+**Live app:** https://rag-assistant-production-1a8ae57d.up.railway.app
 
 ## Approach and system design
 
