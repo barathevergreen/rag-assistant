@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import logging
+import os
 import sys
 import time
 from contextlib import suppress
@@ -134,7 +135,12 @@ print("[init] Ready.")
 @cl.data_layer
 def init_data_layer():
     """Create the local JSON-backed Chainlit conversation store."""
-    return JsonDataLayer(PROJECT_ROOT / "data" / "chat_history")
+    # On Railway set CHAT_HISTORY_DIR to a path on the volume so history
+    # survives redeploys; locally it stays under data/chat_history.
+    history_dir = os.environ.get("CHAT_HISTORY_DIR")
+    return JsonDataLayer(
+        Path(history_dir) if history_dir else PROJECT_ROOT / "data" / "chat_history"
+    )
 
 
 @cl.header_auth_callback
